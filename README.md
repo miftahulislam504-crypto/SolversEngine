@@ -1,5 +1,10 @@
 # CivilOS Structural — Compute Microservice
 
+> **Deployment verification correction — 18 Dec 2026**
+>
+> The historical note below says the Dockerfile had not yet been built and that the first Railway deployment would be its first real build. The project owner confirms that the **Dockerfile build has passed** and the **first actual Railway deployment build has passed**. Those two older statements are superseded. Keep the detailed numerical solver verification below as separate evidence; a successful container build/deployment does not by itself validate every solver mode or engineering design result.
+
+
 Phase 4a: C++ FE solver (Linear Static + Modal + Linear Buckling +
 P-Delta Analysis, Line Element **ও** Shell Element/Slab/Wall) এখন
 পুরোপুরি ইন্টিগ্রেটেড। FastAPI দিয়ে বানানো, Cloud Run/Railway-তে
